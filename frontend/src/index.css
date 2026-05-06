@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base HTML ---------- */
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Light theme (default) */
+:root {
+  color: #213547;
+  background-color: #ffffff;
+}
+
+/* Dark mode override */
+.dark {
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #1e293b; /* slate-800 */
+}
+
+/* ---------- Typography & Layout ---------- */
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  background-color: inherit;
+  color: inherit;
+}
+
+/* Links */
+a {
+  font-weight: 500;
+  color: #3b82f6;
+  text-decoration: none;
+}
+a:hover {
+  color: #2563eb;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+/* Buttons (optional default base style) */
+button {
+  font-family: inherit;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+/* ---------- Utility Classes ---------- */
+.input {
+  @apply w-full border border-gray-300 dark:border-gray-600 rounded px-3 py-2 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.th {
+  @apply px-3 py-2 text-left text-sm font-semibold text-gray-700 dark:text-white;
+}
+
+.td {
+  @apply px-3 py-2 text-sm text-gray-800 dark:text-gray-200;
+}
+
+.btn-blue {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2 rounded;
+}
+
+.btn-view {
+  @apply bg-indigo-500 hover:bg-indigo-600 text-white px-2 py-1 rounded;
+}
+
+.btn-edit {
+  @apply bg-yellow-500 hover:bg-yellow-600 text-white px-2 py-1 rounded;
+}
+
+.btn-delete {
+  @apply bg-red-600 hover:bg-red-700 text-white px-2 py-1 rounded;
+}

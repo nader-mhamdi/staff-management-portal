@@ -1,0 +1,37 @@
+# Project files
+HELP.md
+
+# Build outputs
+/target/
+/build/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Environment
+.env
+
+# STS (Spring Tool Suite)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ
+.idea
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
